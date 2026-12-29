@@ -77,5 +77,15 @@ Original datasets remain attributable to their respective creators. Each dataset
 | [AI2 ARC](https://huggingface.co/datasets/allenai/ai2_arc) | Yes | Attribution; indicate changes; share modified versions under compatible terms. |
 | [BIG-Bench Hard](https://huggingface.co/datasets/maveriq/bigbenchhard) | Yes, provisionally | Retain copyright and license notices; check upstream task rights. |
 | [Medical Meadow MedQA](https://huggingface.co/datasets/medalpaca/medical_meadow_medqa) | Unclear | Confirm original dataset permissions before redistribution. |
+| [MedMCQA](https://huggingface.co/datasets/openlifescienceai/medmcqa) | Yes | Retain notices; indicate changes. |
+| [MedQA](https://huggingface.co/datasets/bigbio/med_qa) | Unclear | Source declares unknown license; obtain permission. |
+| [MedQA USMLE (4 options)](https://huggingface.co/datasets/GBaker/MedQA-USMLE-4-options) | Yes, provisionally | Attribute and indicate changes; verify upstream exam rights. |
+| [MMLU](https://huggingface.co/datasets/cais/mmlu) | Yes | Retain copyright and license notices; check third-party rights. |
+| [MMLU-Pro](https://huggingface.co/datasets/TIGER-Lab/MMLU-Pro) | Yes | Retain copyright and license notices; check third-party rights. |
+| [SciQ](https://huggingface.co/datasets/allenai/sciq) | Yes | Noncommercial only; attribution required. |
+| [WinoGrande](https://huggingface.co/datasets/automated-research-group/winogrande) | Unclear | Exact source does not declare a license; verify upstream and wrapper rights. |
+| [GPQA](https://huggingface.co/datasets/Idavidrein/gpqa) | Yes, restricted | Private use only for examples under access agreement; do not reveal examples online; attribution required. |
+| [GSM8K](https://huggingface.co/datasets/openai/gsm8k) | Yes | Retain copyright and license notices. |
+| [GSM-Plus](https://huggingface.co/datasets/qintongli/GSM-Plus) | Yes | Attribute, indicate changes, and share alike. |
 
-Audit progress: 3 of 51 recorded; remaining 48 unverified. Modification permission does not automatically imply redistribution permission.
+Audit progress: 13 of 51 recorded; remaining 38 unverified. Modification permission does not automatically imply redistribution permission.
