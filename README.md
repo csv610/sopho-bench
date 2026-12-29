@@ -76,4 +76,6 @@ Original datasets remain attributable to their respective creators. Each dataset
 | --- | --- | --- | --- | --- |
 | [AI2 ARC](https://huggingface.co/datasets/allenai/ai2_arc) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Yes | Yes | Attribution, indicate changes, share alike; commercial use permitted. |
 
-Audit progress: 1 of 51 adapters reviewed (2026-12-29). Remaining adapters are unverified. Permissions summarize declared licenses, not independent clearance of third-party content rights.
+| [BIG-Bench Hard](https://huggingface.co/datasets/maveriq/bigbenchhard) | MIT (declared) | Yes | Yes, subject to upstream rights | Retain copyright and license notices; check underlying task rights and upstream Apache-2.0 obligations where applicable. |
+
+Audit progress: 2 of 51 adapters reviewed (2026-12-29). Remaining adapters are unverified. Permissions summarize declared licenses, not independent clearance of third-party content rights.
