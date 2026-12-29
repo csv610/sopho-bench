@@ -69,3 +69,11 @@ Before reporting benchmark scores, verify source dataset revisions and splits, q
 Original datasets remain attributable to their respective creators. Each dataset's original license and access conditions apply; inclusion of an adapter does not imply permission to redistribute its data. Consult the original dataset card before reuse or publication.
 
 ![SophoBench overview](images/sopho.png)
+
+## Dataset licensing audit
+
+| Dataset | Declared license | Can modify? | Can redistribute modified data? | Conditions |
+| --- | --- | --- | --- | --- |
+| [AI2 ARC](https://huggingface.co/datasets/allenai/ai2_arc) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Yes | Yes | Attribution, indicate changes, share alike; commercial use permitted. |
+
+Audit progress: 1 of 51 adapters reviewed (2026-12-29). Remaining adapters are unverified. Permissions summarize declared licenses, not independent clearance of third-party content rights.
