@@ -97,5 +97,15 @@ Original datasets remain attributable to their respective creators. Each dataset
 | [MedQUAD](https://huggingface.co/datasets/lavita/MedQuAD) | Unclear | Exact source and underlying medical content terms not verified. |
 | [MetaMathQA](https://huggingface.co/datasets/meta-math/MetaMathQA) | Yes, provisionally | Retain notices; verify upstream question rights. |
 | [MetaMathQA40K](https://huggingface.co/datasets/meta-math/MetaMathQA-40K) | Yes, provisionally | Retain notices; verify upstream question rights. |
+| [SciBench](https://huggingface.co/datasets/xw27/scibench) | Unclear | Source permissions not verified. |
+| SimpleQA (local JSON) | Unclear | Verify original source and license. |
+| [TruthfulQA](https://huggingface.co/datasets/truthfulqa/truthful_qa) | Unclear | Exact source terms not verified in this review. |
+| [AI2D](https://huggingface.co/datasets/lmms-lab/ai2d) | Unclear | Verify original diagram rights. |
+| [BLINK](https://huggingface.co/datasets/BLINK-Benchmark/BLINK) | Unclear | Verify component dataset and image rights. |
+| [Cauldron](https://huggingface.co/datasets/HuggingFaceM4/the_cauldron) | Conditional | Each component dataset has separate terms; attribute prompts. |
+| [MathV360K](https://huggingface.co/datasets/Zhiqiang007/MathV360K) | Conditional | Mixed source licenses; verify each component before modification or redistribution. |
+| [MMMU](https://huggingface.co/datasets/MMMU/MMMU) | Unclear | Verify original dataset and textbook image rights. |
+| NEJM (local JSON) | Unclear | Verify publisher permissions for questions and images. |
+| [ScienceQA](https://huggingface.co/datasets/derek-thomas/ScienceQA/blob/main/README.md) | Yes, restricted | Noncommercial research only; attribution and share-alike; card text is more restrictive than metadata. |
 
-Audit progress: 23 of 51 recorded; remaining 28 unreviewed. Entries marked unclear require further verification. Modification permission does not automatically imply redistribution permission.
+Audit progress: 33 of 51 recorded; remaining 18 unreviewed. Entries marked unclear require further verification. Modification permission does not automatically imply redistribution permission.
