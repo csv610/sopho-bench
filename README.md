@@ -72,10 +72,10 @@ Original datasets remain attributable to their respective creators. Each dataset
 
 ## Dataset licensing audit
 
-| Dataset | Declared license | Can modify? | Can redistribute modified data? | Conditions |
-| --- | --- | --- | --- | --- |
-| [AI2 ARC](https://huggingface.co/datasets/allenai/ai2_arc) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Yes | Yes | Attribution, indicate changes, share alike; commercial use permitted. |
-| [BIG-Bench Hard](https://huggingface.co/datasets/maveriq/bigbenchhard) | MIT (declared) | Yes | Yes, subject to upstream rights | Retain copyright and license notices; check underlying task rights and upstream Apache-2.0 obligations where applicable. |
-| [Medical Meadow MedQA](https://huggingface.co/datasets/medalpaca/medical_meadow_medqa) | Not explicitly declared on dataset card | Unclear | Not verified | Derived from MedQA; confirm upstream data rights before redistribution. |
+| Benchmark | Can modify? | License restrictions |
+| --- | --- | --- |
+| [AI2 ARC](https://huggingface.co/datasets/allenai/ai2_arc) | Yes | Attribution; indicate changes; share modified versions under compatible terms. |
+| [BIG-Bench Hard](https://huggingface.co/datasets/maveriq/bigbenchhard) | Yes, provisionally | Retain copyright and license notices; check upstream task rights. |
+| [Medical Meadow MedQA](https://huggingface.co/datasets/medalpaca/medical_meadow_medqa) | Unclear | Confirm original dataset permissions before redistribution. |
 
-Audit progress: 3 of 51 adapters reviewed (2026-12-29). Remaining adapters are unverified. Permissions summarize declared licenses, not independent clearance of third-party content rights.
+Audit progress: 3 of 51 recorded; remaining 48 unverified. Modification permission does not automatically imply redistribution permission.
