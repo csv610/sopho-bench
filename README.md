@@ -87,5 +87,15 @@ Original datasets remain attributable to their respective creators. Each dataset
 | [GPQA](https://huggingface.co/datasets/Idavidrein/gpqa) | Yes, restricted | Private use only for examples under access agreement; do not reveal examples online; attribution required. |
 | [GSM8K](https://huggingface.co/datasets/openai/gsm8k) | Yes | Retain copyright and license notices. |
 | [GSM-Plus](https://huggingface.co/datasets/qintongli/GSM-Plus) | Yes | Attribute, indicate changes, and share alike. |
+| [IMO Geometry](https://huggingface.co/datasets/theblackcat102/IMO-geometry) | Yes, provisionally | Retain notices; verify original olympiad question rights. |
+| [MathQA (MATH source)](https://huggingface.co/datasets/lighteval/MATH) | Unclear | Exact source license not verified. |
+| [Medical Meadow Flashcards](https://huggingface.co/datasets/medalpaca/medical_meadow_medical_flashcards) | Unclear | Creative Commons variant unspecified; verify original flashcard rights. |
+| [Medical Meadow WikiDoc Patient](https://huggingface.co/datasets/medalpaca/medical_meadow_wikidoc_patient_information) | Unclear | Creative Commons variant unspecified; check WikiDoc terms. |
+| [MedicalQuestions](https://huggingface.co/datasets/fhirfly/medicalquestions) | Yes, provisionally | Retain copyright and license notices. |
+| [MedicationQA](https://huggingface.co/datasets/truehealth/medicationqa) | Unclear | Source terms not verified. |
+| [MedQnA Version 3](https://huggingface.co/datasets/joseagmz/MedQnA_version3) | Unclear | Source terms not verified. |
+| [MedQUAD](https://huggingface.co/datasets/lavita/MedQuAD) | Unclear | Exact source and underlying medical content terms not verified. |
+| [MetaMathQA](https://huggingface.co/datasets/meta-math/MetaMathQA) | Yes, provisionally | Retain notices; verify upstream question rights. |
+| [MetaMathQA40K](https://huggingface.co/datasets/meta-math/MetaMathQA-40K) | Yes, provisionally | Retain notices; verify upstream question rights. |
 
-Audit progress: 13 of 51 recorded; remaining 38 unverified. Modification permission does not automatically imply redistribution permission.
+Audit progress: 23 of 51 recorded; remaining 28 unreviewed. Entries marked unclear require further verification. Modification permission does not automatically imply redistribution permission.
